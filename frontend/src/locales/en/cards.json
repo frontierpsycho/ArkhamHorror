@@ -741,7 +741,7 @@
       "discard": "Discard Lie in Wait to add +1 damage"
     },
     "livingInk": {
-      "doNotCharge": "Do not charge from Living Ink and ignore its ability for the remainder of the round (Subtle Depiction)",
+      "doNotCharge": "Do not remove 1 charge from Living Ink and ignore its ability for the remainder of the round (Subtle Depiction)",
       "remove1Charge": "Remove 1 charge"
     },
     "localMap": {
